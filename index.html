@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaykh Ahmer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #7a7777;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        nav {
+            width: 100%;
+            background: #111;
+            padding: 20px 0;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #f0c330;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: auto;
+            animation: fadeIn 2.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 100px 15%;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        /* COURSE GRID */
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .course-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s ease;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .course-card h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        /* CONTACT FORM */
+        form {
+            display: grid;
+            gap: 15px;
+            max-width: 500px;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border-radius: 5px;
+            border: 1px solid #bbb;
+            width: 100%;
+        }
+
+        button {
+            padding: 14px;
+            border: none;
+            background: #111;
+            color: white;
+            font-size: 17px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #f0c330;
+            color: black;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        .spacer {
+            height: 80px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="spacer"></div>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>Shaykh Ahmer</h1>
+        <p>Education • Skills • Growth — Learn Islamic basics & modern digital skills.</p>
+    </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+   
+    <h2 style="color: white;">About</h2>
+
+    
+
+<p style="color: rgb(3, 3, 3); background-color: white; padding: 20px; border-radius: 10px; display: block;">
+ 
+
+  Welcome! This platform offers a combination of **Islamic basic courses** and **modern web development skills**.  
+        Whether you want to learn foundational Islamic knowledge or build a career in tech, everything is available here in one place.
+    </p>
+    
+</section>
+
+<!-- COURSES SECTION -->
+<section id="courses">
+    <h2 style="color: white;">courses</h2>
+    <div class="course-grid">
+
+        <!-- ISLAMIC COURSES -->
+        <div class="course-card">
+            <h3>Basic Islamic Studies</h3>
+            <p>Learn essential Islamic beliefs, daily practices, and moral teachings.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Quran Reading Course</h3>
+            <p>Step-by-step guidance for beginners to read the Quran with proper pronunciation.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Masnoon Duas Course</h3>
+            <p>Memorize and understand daily duas with meanings.</p>
+        </div>
+
+        <!-- WEB DEVELOPMENT COURSES -->
+        <div class="course-card">
+            <h3>HTML & CSS</h3>
+            <p>Learn how to build beautiful and responsive web pages from scratch.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>JavaScript Basics</h3>
+            <p>Understand the core concepts of JS and create interactive websites.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Full Stack Web Development</h3>
+            <p>Master frontend + backend and build real-world web apps.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+     <h2 style="color: white;">contact</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Email Address">
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Shaykh Ahmer — All Rights Reserved
+</footer>
+
+</body>
+</html>
